@@ -12,13 +12,15 @@ def password(pwd):
         points = points + 1
     if any(char.isdigit() for char in pwd):
         points = points + 1
-    if any(speci in pwd for speci in special_char):
+    if any(sc in pwd for sc in special_char):
         points = points + 1
     status = ""
-    if points <= 2:
+    if points == 0:
+        return "Empty"
+    elif points <= 2:
         status += "Weak"
     elif points < 5:
-        status += 'Good'
+        status += 'Good!'
     else:
          status += 'Secure!'
     bar = f'    {status}\n [{full_bar*points}{empty_bar*(5-points)}]'
