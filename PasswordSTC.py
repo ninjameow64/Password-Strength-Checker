@@ -1,5 +1,6 @@
 full_bar = "#"
 empty_bar = " "
+special_char = ["!","@",'#','$','%','^','&',"*"]
 
 def password(pwd):
     points = 0
@@ -11,7 +12,10 @@ def password(pwd):
         points = points + 1
     if any(char.isdigit() for char in pwd):
         points = points + 1
+    if any(speci in pwd for speci in special_char):
+        points = points + 1
     return points        
 
 print(password("1234567hello"))
 print(password("123456Hello"))
+print(password("123456Hello!"))
