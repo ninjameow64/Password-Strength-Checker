@@ -50,7 +50,7 @@ python password_checker.py
 ## Example  
    
 ```  print(password(Hello1234))
->>	Good!
+>>Good!
 [🟩🟩🟩🟩⬜]  
 ```  
    

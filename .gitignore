@@ -1,3 +1,4 @@
 .~lock*
 _pycache_/
 *.pyc
+.env
