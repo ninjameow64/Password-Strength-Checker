@@ -44,16 +44,15 @@ No extra libraries are needed.
 ```bash  
 python password_checker.py  
 ```  
-   
-4. Type a password when the program asks for one.  
-5. The program will show the points, the strength bar, and the message.  
+ 
+4. The program will show the points, the strength bar, and the message.  
    
 ## Example  
    
 ```  
 Enter your password: Hello123  
-Score: 4/5  
-[████████░░] Good  
+   Good!  
+[████████░░]  
 ```  
    
 ## Notes  
