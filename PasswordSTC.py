@@ -14,8 +14,19 @@ def password(pwd):
         points = points + 1
     if any(speci in pwd for speci in special_char):
         points = points + 1
-    return points        
+    status = ""
+    if points <= 2:
+        status += "Weak"
+    elif points < 5:
+        status += 'Good'
+    else:
+         status += 'Secure!'
+    bar = f'{status} [{full_bar*points}{empty_bar*(5-points)}]'
+    return bar
+        
+               
 
 print(password("1234567hello"))
 print(password("123456Hello"))
 print(password("123456Hello!"))
+print(password("1234h"))
