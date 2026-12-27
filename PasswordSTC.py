@@ -1,5 +1,5 @@
-full_bar = "#"
-empty_bar = " "
+full_bar = "🟩"
+empty_bar = "⬜"
 special_char = ["!","@",'#','$','%','^','&',"*"]
 
 def password(pwd):
@@ -21,7 +21,7 @@ def password(pwd):
         status += 'Good'
     else:
          status += 'Secure!'
-    bar = f'{status} [{full_bar*points}{empty_bar*(5-points)}]'
+    bar = f'    {status}\n [{full_bar*points}{empty_bar*(5-points)}]'
     return bar
         
                
