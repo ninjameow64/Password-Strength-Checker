@@ -2,7 +2,7 @@
    
 A small Python program that checks how strong a password is. It tests the password against some common password rules, gives one point for each rule it passes, and shows a strength bar with a message: **Weak**, **Good**, or **Secure**.  
    
-This is a practice project I made while learning Python. It may not be updated in the future.  
+This is a practice project I made while learning Python and to get hands on practice with git. It may not be updated in the future.  
    
 ## Features  
    
@@ -26,8 +26,8 @@ Each rule below gives 1 point if the password meets it:
 | Points | Strength Message |  
 | ------ | ---------------- |  
 | 0 - 2  | Weak             |  
-| 3 - 4  | Good             |  
-| 5      | Secure           |  
+| 3 - 4  | Good!             |  
+| 5      | Secure!           |  
    
 ## Requirements  
    
@@ -38,22 +38,20 @@ No extra libraries are needed.
 ## How to Run  
    
 1. Clone or download this repository.  
-2. Open a terminal in the project folder.  
-3. Run the program:  
-   
+2. Open the python file in an text editor, then enter your password in the function.  
+3. Run the program by running it in IDE or in the terminal:
 ```bash  
 python password_checker.py  
 ```  
    
 4. Type a password when the program asks for one.  
-5. The program will show the points, the strength bar, and the message.  
+5. The program will show the the strength bar.  
    
 ## Example  
    
-```  
-Enter your password: Hello123  
-Score: 4/5  
-[████████░░] Good  
+```  print(password(Hello1234))
+>>	Good!
+[🟩🟩🟩🟩⬜]  
 ```  
    
 ## Notes  
