@@ -25,9 +25,13 @@ def password(pwd):
     bar = f'{status}|Points:{points}\n[{full_bar*points}{empty_bar*(5-points)}]'
     return bar
         
-               
+def main():
+    print("|Password strength checker|\n|Exit the program by typing 'quit'|")
+    while True:
+        pwd_input = input('\nEnter a password to check: ').strip()
+        if pwd_input == 'quit':
+            break
+        print((password(pwd_input)))
 
-print(password("1234567hello"))
-print(password("123456Hello"))
-print(password("123456Hello!"))
-print(password("1234h"))
+if __name__ == "__main__":
+    main()
