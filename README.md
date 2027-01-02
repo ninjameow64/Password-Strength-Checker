@@ -9,7 +9,7 @@ This is a practice project I made while learning Python and to get hands on prac
 - Checks the password against standard password rules  
 - Gives +1 point for each rule that the password passes  
 - Shows a bar that fills up according to the password's strength  
-- Displays one of three messages: **Weak**, **Good**, or **Secure**  
+- Displays one of three messages: **Weak**, **Good!**, or **Secure!**  
    
 ## Password Rules  
    
@@ -45,13 +45,15 @@ python password_checker.py
 ```  
    
 4. Type a password when the program asks for one.  
-5. The program will show the the strength bar.  
+5. The program will show the the strength bar along with points. 
    
 ## Example  
    
-```  print(password(Hello1234))
->>Good!
-[🟩🟩🟩🟩⬜]  
+```  
+|Password strength checker|
+|Exit the program by typing 'quit'|
+
+Enter a password to check: [User input]
 ```  
    
 ## Notes  
