@@ -14,16 +14,15 @@ def password(pwd):
         points = points + 1
     if any(sc in pwd for sc in special_char):
         points = points + 1
-    status = ""
-    if points == 0:
-        return "Empty"
+    if len(pwd) == 0:
+        status = "Empty"
     elif points <= 2:
-        status += "Weak"
+        status = "Weak"
     elif points < 5:
-        status += 'Good!'
+        status = 'Good!'
     else:
-         status += 'Secure!'
-    bar = f'    {status}\n [{full_bar*points}{empty_bar*(5-points)}]'
+         status = 'Secure!'
+    bar = f'{status}|Points:{points}\n[{full_bar*points}{empty_bar*(5-points)}]'
     return bar
         
                
